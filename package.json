@@ -1,0 +1,1 @@
+{"description":"TeleBrief - Telegram triage on Even Realities G2. Platform-independent core, backend, and glasses app scaffold.","name":"telebrief","private":true,"scripts":{"demo":"node demo/simulate-session.ts","server":"node server/server.ts","test":"node tests/run-tests.ts"},"type":"module","version":"0.1.0"}
